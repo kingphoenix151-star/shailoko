@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHOENIX THE SHAILOKO - Lending Institution</title>
+    <style>
+        /* Professional Theme: Modern, clean with blue and gold accents for finance/trust */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        /* Header with Navigation */
+        header {
+            background-color: #003366; /* Deep blue for professionalism */
+            color: white;
+            padding: 20px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        nav h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffd700; /* Gold hover for elegance */
+        }
+
+        /* Hero Section with Moving Background Animation */
+        .hero {
+            height: 100vh;
+            background: url('https://via.placeholder.com/1920x1080?text=Phoenix+Background') no-repeat center center/cover; /* Replace with your image URL */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            animation: zoom 20s ease-in-out infinite; /* Subtle zoom animation */
+            position: relative;
+        }
+
+        @keyframes zoom {
+            0% { background-size: 100%; }
+            50% { background-size: 110%; }
+            100% { background-size: 100%; }
+        }
+
+        .hero-content {
+            background: rgba(0, 51, 102, 0.7); /* Semi-transparent overlay */
+            padding: 40px;
+            border-radius: 10px;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin: 0;
+        }
+
+        .hero p {
+            font-size: 24px;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        #about, #services {
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+            border-radius: 10px;
+            margin: 20px auto;
+        }
+
+        h2 {
+            color: #003366;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .service-item {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .service-item:hover {
+            transform: scale(1.05); /* Interactive hover effect */
+        }
+
+        /* Contact Section */
+        #contact {
+            background-color: #003366;
+            color: white;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        input, textarea {
+            margin: 10px 0;
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #ffd700;
+            color: #003366;
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background-color: #e6c200;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+            }
+
+            nav ul li {
+                margin: 10px 0;
+            }
+
+            .hero h2 {
+                font-size: 32px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <h1>PHOENIX THE SHAILOKO</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Welcome to PHOENIX THE SHAILOKO</h2>
+            <p>Your Trusted Lending Institution for Financial Growth and Support</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>PHOENIX THE SHAILOKO is a reliable lending institution dedicated to providing accessible financial solutions. We help individuals and businesses achieve their goals through tailored loans and expert advice. Our commitment to transparency, integrity, and customer satisfaction sets us apart in the financial sector.</p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="service-grid">
+            <div class="service-item">
+                <h3>Personal Loans</h3>
+                <p>Flexible loans for personal needs with competitive rates and quick approval.</p>
+            </div>
+            <div class="service-item">
+                <h3>Business Financing</h3>
+                <p>Support for businesses with customized funding options to fuel growth.</p>
+            </div>
+            <div class="service-item">
+                <h3>Financial Consulting</h3>
+                <p>Expert advice to help you manage your finances effectively.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: blessingsmkandawire413@gmail.com</p>
+        <p>Phone: 0968949859 | 0771901352</p>
+        <form action="https://formspree.io/f/your-form-id" method="POST"> <!-- Replace 'your-form-id' with your Formspree ID after signing up at formspree.io -->
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Request</button>
+        </form>
+        <p>Submit your request above, and we'll respond via email promptly.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 PHOENIX THE SHAILOKO. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript for Interactivity -->
+    <script>
+        // Smooth Scroll for Navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple Alert for Form Submission (Optional Enhancement)
+        document.querySelector('form').addEventListener('submit', function() {
+            alert('Your request has been sent! We will reply via email.');
+        });
+    </script>
+
+    <!-- Chatbot Integration (Tawk.to) - Sign up at tawk.to and replace 'your-widget-id' with your actual widget ID -->
+    <script type="text/javascript">
+        var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+        (function(){
+            var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+            s1.async=true;
+            s1.src='https://embed.tawk.to/your-widget-id/default'; // Replace 'your-widget-id' with your Tawk.to widget ID
+            s1.charset='UTF-8';
+            s1.setAttribute('crossorigin','*');
+            s0.parentNode.insertBefore(s1,s0);
+        })();
+    </script>
+
+</body>
